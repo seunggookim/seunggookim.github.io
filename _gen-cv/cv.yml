@@ -131,6 +131,7 @@ sections:
 
       - when: "2021"
         what: Postdoc Research Grant Award, The Charles Lafitte Foundation Program for Research in Psychology & Neuroscience, Duke University, NC, USA
+        amount: US$1,960 (1 year)
         details:
           - "Project: “Temporal Processing in Tonal and Atonal Music” (Amazon MTurk)"
 
